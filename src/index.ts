@@ -52,7 +52,7 @@ export const plainText = (html: string) => decodeEntities(html.replace(/<[^>]*>/
 
 /** The user agent Siki's built-in interpreter read with (bbs_ua), naming this plugin. */
 const readHeaders = (ctx: SiteContext, extra: Record<string, string> = {}) =>
-  ({ 'user-agent': `Monazilla/1.00 siki-site-jpnkn/${ctx.plugin.version}`, ...extra })
+  ({ 'user-agent': `Monazilla/1.00 SikiSP/${ctx.plugin.version}`, ...extra })
 
 function fetchText(ctx: SiteContext, url: string, headers?: Record<string, string>): Promise<FetchResult> {
   return ctx.fetch(url, { encoding: ENCODING, headers: readHeaders(ctx, headers) })
