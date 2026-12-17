@@ -81,7 +81,7 @@ test('the board reads SETTING.TXT and subject.txt in Shift_JIS with a Monazilla 
   ])
   for (const r of ctx.requests) {
     assert.equal(r.init.encoding, 'cp932')
-    assert.equal(r.init.headers?.['user-agent'], 'Monazilla/1.00 siki-site-jpnkn/1.0.0')
+    assert.equal(r.init.headers?.['user-agent'], 'Monazilla/1.00 SikiSP/1.0.0')
   }
 
   const missing = createTestContext({ routes: { [`https://${HOST}/develop/SETTING.TXT`]: 'BBS_THREAD_STOP=1000\n' } })

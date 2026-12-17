@@ -38,7 +38,7 @@ Siki の「設定 › プラグイン › サイトプラグイン」の「登�
 
 ## 動作
 
-- 読み取りには `Monazilla/1.00 siki-site-jpnkn/<版>` の User-Agent を付けます（以前の内蔵の対応も Monazilla の User-Agent で読んでいました）。この User-Agent はワークスペースの読み取りの User-Agent より優先されます。
+- 読み取りには `Monazilla/1.00 SikiSP/<プラグインの版>` の User-Agent を付けます（以前の内蔵の対応も Monazilla の User-Agent で読んでいました）。この User-Agent はワークスペースの読み取りの User-Agent より優先されます。
 - 板名と名無しの名前は `SETTING.TXT` の `BBS_TITLE`、`BBS_NONAME_NAME` から、一覧は `subject.txt` から読みます（どちらも Shift_JIS）。
 - スレッドは `dat/<スレッド>.dat` を読みます。最初は全体を読み、dat のバイト数を Siki に覚えてもらいます（`ThreadPage.cursor`）。更新では、覚えたバイト数の 1 バイト前から `Range` で読み、そこが改行なら続きのレスだけを足します。改行でなければ（あぼーんなどで dat が書き換わったとき）全体を読み直します。新しいレスがなければ何も変えません。
 - `dat/` にないスレッドは `kako/<4桁>/<5桁>/<スレッド>.dat` を探し、あれば過去ログとして開きます。
