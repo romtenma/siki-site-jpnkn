@@ -1,0 +1,41 @@
+{
+  "name": "siki-site-jpnkn",
+  "version": "1.0.0",
+  "description": "Siki site plugin for BBS.JPNKN.COM (bbs.jpnkn.com)",
+  "private": true,
+  "main": "dist/index.js",
+  "license": "MIT",
+  "siki": {
+    "type": "site",
+    "id": "jpnkn",
+    "apiVersion": 1,
+    "title": "BBS.JPNKN.COM",
+    "description": "BBS.JPNKN.COM の板とスレッド、過去ログ倉庫を閲覧し、レスとスレッドを書き込む",
+    "domains": [
+      "jpnkn.com"
+    ],
+    "thread": {
+      "slip": true
+    },
+    "post": {
+      "reply": true,
+      "createThread": true
+    },
+    "homepage": "https://bbs.jpnkn.com/",
+    "repository": "https://github.com/romtenma/siki-site-jpnkn"
+  },
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --format=cjs --target=node20 --outfile=dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"test/**/*.test.ts\"",
+    "validate": "npm run build && siki-site validate",
+    "pack": "npm run build && siki-site pack"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "esbuild": "^0.28.2",
+    "siki-site-plugin-sdk": "file:./tools/siki-site-plugin-sdk",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
