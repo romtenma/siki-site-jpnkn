@@ -2,8 +2,8 @@ import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runArchive, runCreateThread, runReply, runResolveUrl, runThread, runThreadList } from 'siki-site-plugin-sdk/testing'
-import type { FetchInit } from 'siki-site-plugin-sdk'
+import { createTestContext, readManifest, runArchive, runCreateThread, runReply, runResolveUrl, runThread, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
+import type { FetchInit } from '@romtenma/siki-site-plugin-sdk'
 import plugin, { datUrl, kakoUrl, parseCursor, postForm, readAnswer, writeUrl } from '../src/index'
 
 // The dat, subject.txt and SETTING.TXT here are written in the form bbs.jpnkn.com served
